@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 
 export function Contact() {
   const [formData, setFormData] = useState({
@@ -38,12 +38,6 @@ export function Contact() {
       value: "marufdev.contact@gmail.com",
       href: "mailto:marufdev.contact@gmail.com",
     },
-    // {
-    //   icon: <Phone className="w-5 h-5" />,
-    //   title: "Phone",
-    //   value: "+1 (555) 123-4567",
-    //   href: "tel:+15551234567",
-    // },
     {
       icon: <MapPin className="w-5 h-5" />,
       title: "Location",
@@ -61,8 +55,8 @@ export function Contact() {
           </h2>
           <div className="w-20 h-1 bg-primary mx-auto mb-8"></div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            I'm always interested in new opportunities and exciting projects.
-            Let's discuss how we can work together!
+            I&apos;m always interested in new opportunities and exciting
+            projects. Let&apos;s discuss how we can work together!
           </p>
         </div>
 
@@ -71,12 +65,12 @@ export function Contact() {
           <div className="space-y-8">
             <div>
               <h3 className="font-playfair font-bold text-2xl text-foreground mb-6">
-                Let's Connect
+                Let&apos;s Connect
               </h3>
               <p className="text-muted-foreground leading-relaxed mb-8">
                 Whether you have a project in mind, want to collaborate, or just
-                want to say hello, I'd love to hear from you. Feel free to reach
-                out through any of the channels below.
+                want to say hello, I&apos;d love to hear from you. Feel free to
+                reach out through any of the channels below.
               </p>
             </div>
 

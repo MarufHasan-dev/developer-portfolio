@@ -22,6 +22,26 @@ export const metadata: Metadata = {
   title: "Maruf Hasan - Frontend Developer",
   description:
     "Portfolio of Maruf Hasan, a passionate frontend developer specializing in React, Next.js, and modern web technologies.",
+  keywords: "frontend developer, react, next.js, typescript, javascript, web development, portfolio",
+  authors: [{ name: "Maruf Hasan" }],
+  creator: "Maruf Hasan",
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://your-portfolio-url.com",
+    title: "Maruf Hasan - Frontend Developer",
+    description:
+      "Portfolio of Maruf Hasan, a passionate frontend developer specializing in React, Next.js, and modern web technologies.",
+    siteName: "Maruf Hasan's Portfolio",
+    images: [
+      {
+        url: "/profile-picture.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Maruf Hasan - Frontend Developer",
+      },
+    ],
+  },
   generator: "v0.app",
 };
 

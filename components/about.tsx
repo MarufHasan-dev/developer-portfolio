@@ -37,17 +37,17 @@ export function About() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I'm a passionate frontend developer with over 4 years of
-                experience creating digital experiences that users love. I
+                Maruf Hasan is a passionate frontend developer with over 4 years
+                of experience creating digital experiences that users love. I
                 specialize in React, Next.js, and modern web technologies,
                 always staying up-to-date with the latest trends and best
                 practices.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                When I'm not coding, you'll find me exploring new design trends,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community. I believe in the power of collaboration
-                and continuous learning.
+                When I&apos;m not coding, you&apos;ll find me exploring new
+                design trends, contributing to open-source projects, or sharing
+                knowledge with the developer community. I believe in the power
+                of collaboration and continuous learning.
               </p>
               <div className="flex flex-wrap gap-3 pt-4">
                 {[
