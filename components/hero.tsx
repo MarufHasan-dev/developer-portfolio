@@ -17,7 +17,7 @@ export function Hero() {
           {/* Profile Image */}
           <div className="relative mx-auto w-32 h-32 sm:w-40 sm:h-40 lg:w-48 lg:h-48">
             <Image
-              src="/profile-picture.jpg"
+              src="/profile-final.png"
               alt="Maruf Hasan - Frontend Developer"
               fill
               className="rounded-full object-cover border-4 border-primary/20 shadow-xl"

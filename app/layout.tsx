@@ -22,13 +22,14 @@ export const metadata: Metadata = {
   title: "Maruf Hasan - Frontend Developer",
   description:
     "Portfolio of Maruf Hasan, a passionate frontend developer specializing in React, Next.js, and modern web technologies.",
-  keywords: "frontend developer, react, next.js, typescript, javascript, web development, portfolio",
+  keywords:
+    "frontend developer, react, next.js, typescript, javascript, web development, portfolio",
   authors: [{ name: "Maruf Hasan" }],
   creator: "Maruf Hasan",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://your-portfolio-url.com",
+    url: "https://marufhasan-dev.vercel.app",
     title: "Maruf Hasan - Frontend Developer",
     description:
       "Portfolio of Maruf Hasan, a passionate frontend developer specializing in React, Next.js, and modern web technologies.",
